@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriChat - Assistente de Nutrição</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chatgpt-bg">
+        <div class="chatgpt-container">
+            <header class="chatgpt-header">
+                <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png" alt="Ícone alimentação" class="chatgpt-icon">
+                <h1>NutriChat</h1>
+            </header>
+            <main class="chatgpt-main">
+                <div class="chatgpt-messages" id="chatgpt-messages">
+                    <!-- Mensagens do chat aparecem aqui -->
+                </div>
+                <form class="chatgpt-input-area" id="chatgpt-form">
+                    <textarea id="document-text" placeholder="Digite sua dúvida ou objetivo alimentar..." rows="2"></textarea>
+                    <button id="summarize-btn" type="submit"><span class="material-symbols-outlined">enviar</span></button>
+                </form>
+            </main>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
